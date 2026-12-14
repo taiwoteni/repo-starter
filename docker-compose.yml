@@ -1,0 +1,15 @@
+# Sample service: replace "app" with the real one. Keep the health check pattern:
+# `make up` waits on it, and so does CI.
+services:
+  app:
+    image: nginx:1.30.9-alpine
+    ports:
+      - "${APP_PORT:-8080}:80"
+    volumes:
+      - ./sample/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 5s

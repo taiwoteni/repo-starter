@@ -1,0 +1,57 @@
+# {{PROJECT_NAME}}
+
+[![CI](https://github.com/{{OWNER}}/{{REPO}}/actions/workflows/ci.yml/badge.svg)](https://github.com/{{OWNER}}/{{REPO}}/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+{{DESCRIPTION}}
+
+## The problem
+
+<!-- Two sentences: what goes wrong without this, and for whom. -->
+
+## Architecture
+
+```mermaid
+flowchart LR
+    client[Client] --> api[Service]
+    api --> db[(Database)]
+```
+
+More detail, including the main request flow, in [docs/architecture.md](docs/architecture.md).
+
+## Quick start
+
+```sh
+git clone https://github.com/{{OWNER}}/{{REPO}}.git
+cd {{REPO}}
+cp .env.example .env
+make up      # starts the stack and waits for health checks
+make seed    # loads demo data
+make test
+```
+
+## The number
+
+<!-- One hard number: a benchmark, a tested invariant, or a measured latency. -->
+
+| Metric | Result | How it was measured |
+| --- | --- | --- |
+| | | Machine, load, and the exact command |
+
+## Failure modes and limits
+
+<!-- The two or three that matter most. The full list is in docs/failure-modes.md. -->
+
+See [docs/failure-modes.md](docs/failure-modes.md).
+
+## Decisions
+
+Recorded in [docs/decisions/](docs/decisions/), one file per decision.
+
+## Future work
+
+<!-- Anything from the "won't build" list goes here, not into the code. -->
+
+## Licence
+
+[MIT](LICENSE)
