@@ -3,7 +3,7 @@
 [![CI](https://github.com/taiwoteni/repo-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/taiwoteni/repo-starter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A language-agnostic starting point for a small, well-documented service. Every repo made from it has the same shape: a README that leads with the problem, decision records, a failure-modes page, CI with a secret scan, and the same six `make` commands.
+A language-agnostic starting point for a small, well-documented service. Every repo made from it has the same shape: a README that leads with the problem, decision records, a failure-modes page, CI with a secret scan, and six `make` commands they all share.
 
 ## Use it
 
@@ -58,11 +58,18 @@ Dependabot opens weekly PRs for the Actions and Docker images.
 
 ## Stack templates
 
-Built from this one, each adding a real service and test setup:
+Built from this one, each adding a real service, its tests and more `make` commands:
 
-- `template-spring-postgres` (Spring Boot, PostgreSQL, Testcontainers)
-- `template-node-ts` (Node, strict TypeScript, Vitest)
-- `template-flutter-package` (Dart package with an example app)
+- [template-spring-postgres](https://github.com/taiwoteni/template-spring-postgres): Spring Boot, PostgreSQL, Testcontainers.
+- [template-node-ts](https://github.com/taiwoteni/template-node-ts): Node, strict TypeScript, Fastify, Vitest.
+- `template-flutter-package`: a Dart package with an example app. Planned, not built yet.
+
+## Built from it
+
+Through template-spring-postgres:
+
+- [ledger-escrow](https://github.com/taiwoteni/ledger-escrow): a double-entry ledger and escrow state machine, with idempotent writes and nightly reconciliation.
+- [policy-engine](https://github.com/taiwoteni/policy-engine): multi-tenant authorization with policies as data and a tamper-evident audit log.
 
 ## Licence
 
