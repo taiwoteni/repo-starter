@@ -4,6 +4,10 @@ All notable changes to this template are recorded here. The format follows [Keep
 
 ## [Unreleased]
 
+### Fixed
+
+- `init.sh` reads the owner and repository from a GitHub remote whose name contains a dot, instead of stopping with "OWNER is empty".
+
 ### Changed
 
 - Dependabot takes nginx patch updates only, keeping the sample service on the stable line.
