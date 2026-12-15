@@ -2,7 +2,7 @@
 # `make up` waits on it, and so does CI.
 services:
   app:
-    image: nginx:1.30.9-alpine
+    image: nginx:1.31.0-alpine
     ports:
       - "${APP_PORT:-8080}:80"
     volumes:
