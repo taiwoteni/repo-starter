@@ -8,3 +8,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # nginx odd minors (1.31, 1.33) are its development line. Stay on the
+      # stable line and take patches only; move to the next stable by hand.
+      - dependency-name: nginx
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]

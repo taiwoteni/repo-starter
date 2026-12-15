@@ -4,6 +4,10 @@ All notable changes to this template are recorded here. The format follows [Keep
 
 ## [Unreleased]
 
+### Changed
+
+- Dependabot takes nginx patch updates only, keeping the sample service on the stable line.
+
 ## [0.1.0] - 2026-12-15
 
 ### Added
