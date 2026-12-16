@@ -62,7 +62,7 @@ Built from this one, each adding a real service, its tests and more `make` comma
 
 - [template-spring-postgres](https://github.com/taiwoteni/template-spring-postgres): Spring Boot, PostgreSQL, Testcontainers.
 - [template-node-ts](https://github.com/taiwoteni/template-node-ts): Node, strict TypeScript, Fastify, Vitest.
-- `template-flutter-package`: a Dart package with an example app. Planned, not built yet.
+- [template-flutter-package](https://github.com/taiwoteni/template-flutter-package): a Dart package with a Flutter example app and a shelf reference server, with a pub.dev dry run in CI.
 
 ## Built from it
 
