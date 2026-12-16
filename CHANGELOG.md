@@ -11,7 +11,7 @@ All notable changes to this template are recorded here. The format follows [Keep
 ### Changed
 
 - Dependabot takes nginx patch updates only, keeping the sample service on the stable line.
-- The README links the stack templates, including template-flutter-package, and lists the projects built from it.
+- The README links the stack templates, including template-flutter-package, and lists the projects built from them.
 
 ## [0.1.0] - 2026-12-15
 

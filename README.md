@@ -71,6 +71,12 @@ Through template-spring-postgres:
 - [ledger-escrow](https://github.com/taiwoteni/ledger-escrow): a double-entry ledger and escrow state machine, with idempotent writes and nightly reconciliation.
 - [policy-engine](https://github.com/taiwoteni/policy-engine): multi-tenant authorization with policies as data and a tamper-evident audit log.
 
+Through template-node-ts:
+
+- [delivery-forecast](https://github.com/taiwoteni/delivery-forecast): Monte Carlo delivery forecasts from past throughput, with a backtest that measures how often the forecast was right.
+- [llm-router](https://github.com/taiwoteni/llm-router): routes each request to a model under a budget, traces every call with tokens and cost, and replays stored traces on another model.
+- [webhook-delivery](https://github.com/taiwoteni/webhook-delivery): signed webhooks on a Postgres queue, retried with backoff into a dead-letter queue, with per-endpoint isolation.
+
 ## Licence
 
 [MIT](LICENSE)
